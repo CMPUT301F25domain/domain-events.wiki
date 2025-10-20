@@ -51,6 +51,10 @@
  <img src="https://github.com/user-attachments/assets/cab99d69-19a6-48b8-92ec-dc7d752e31f3" width="100%">
 </p>
 
+## Storyboard: Start Draw/Lottery
+<p align="center">
+ <img src="https://github.com/user-attachments/assets/f35ade50-075e-486d-bb9a-8d0999f124a3" width="100%">
+</p>
 
 
 
