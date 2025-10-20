@@ -17,7 +17,7 @@
 ### Entry (core domain project)
 | Responsibility | Collaborators |
 |----------------|----------------|
-| Represent user-created record (id, ownerId, title, body, timestamp, location/photoUris/tags/visibility) | EntryRepository |
+| Represent user-created record (id, ownerId, title, body,<br>timestamp, location/photoUris/tags/visibility) | EntryRepository |
 | Validate fields (title not empty, etc.) | ImageStorageService |
 | Own relationships to user content | User |
 
