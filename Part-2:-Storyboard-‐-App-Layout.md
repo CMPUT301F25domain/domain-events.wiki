@@ -9,10 +9,12 @@
 
 ## Storyboard: Event List
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/b258ba7b-fd85-42ad-ab66-982e94da62ce" width="100%" height="100%">
+  <img src="https://github.com/user-attachments/assets/b258ba7b-fd85-42ad-ab66-982e94da62ce" width="100%">
 </p>
 ## Storyboard: QR Scanner
-<img width="1920" height="1080" alt="3" src="https://github.com/user-attachments/assets/4e017f41-0e85-49d3-839b-2fedbc3362cd" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4e017f41-0e85-49d3-839b-2fedbc3362cd" width="100%">
+</p>
 
 ## Storyboard: Event Details
 <img width="1920" height="1080" alt="4" src="https://github.com/user-attachments/assets/65a35e2a-449f-4906-b5b7-2a6e71a17f87" />
