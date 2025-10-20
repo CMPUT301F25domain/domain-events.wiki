@@ -45,5 +45,12 @@
 hellooo
 
 # Storyboard: Organizer End
+***
 
 ***
+# Storyboard: Admin
+***
+## Storyboard: 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d8f024d2-98f1-4968-b94a-39670d9a8453" width="100%">
+</p>
