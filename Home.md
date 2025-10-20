@@ -12,4 +12,4 @@ Farzan Faisal - mfaisal2
 * Part 1:
 * Part 2:
   
-   * 
+   * [Storyboard - App Layout](https://github.com/CMPUT301F25domain/domain-events/wiki/Storyboard-%E2%80%90-App-Layout)
