@@ -42,7 +42,9 @@
 # Storyboard: Organizer
 ***
 ## Storyboard: Event Management
-<img width="1920" height="1080" alt="Event Management" src="https://github.com/user-attachments/assets/8adadbfa-a2c0-41a6-8e0b-730b9466a6c9" />
+<p align="center">
+ <img src="https://github.com/user-attachments/assets/8adadbfa-a2c0-41a6-8e0b-730b9466a6c9" width="100%">
+</p>
 
 
 
