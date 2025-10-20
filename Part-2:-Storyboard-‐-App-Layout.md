@@ -14,7 +14,7 @@
 
 ## Storyboard: QR Scanner
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/4e017f41-0e85-49d3-839b-2fedbc3362cd" width="100%">
+  <img src="https://github.com/user-attachments/assets/13e17538-d1ef-4cc7-a856-8bbe79f202e8" width="100%">
 </p>
 
 ## Storyboard: Event Details
