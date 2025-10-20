@@ -46,6 +46,12 @@
  <img src="https://github.com/user-attachments/assets/8adadbfa-a2c0-41a6-8e0b-730b9466a6c9" width="100%">
 </p>
 
+## Storyboard: Lottery And Selection
+<p align="center">
+ <img src="https://github.com/user-attachments/assets/cab99d69-19a6-48b8-92ec-dc7d752e31f3" width="100%">
+</p>
+
+
 
 
 
