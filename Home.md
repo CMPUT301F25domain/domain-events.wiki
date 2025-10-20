@@ -14,3 +14,4 @@ Tesera Berhane - tesera
 * Part 2:
   
    * [Storyboard - App Layout](https://github.com/CMPUT301F25domain/domain-events/wiki/Storyboard-%E2%80%90-App-Layout)
+   * [CRC Cards](https://github.com/CMPUT301F25domain/domain-events/wiki/CRC-Cards)
