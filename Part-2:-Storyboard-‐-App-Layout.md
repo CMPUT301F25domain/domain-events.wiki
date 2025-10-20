@@ -54,5 +54,5 @@
 ***
 ## Storyboard: 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/d8f024d2-98f1-4968-b94a-39670d9a8453" width="100%">
+  <img src="https://github.com/user-attachments/assets/8390c1c1-0343-4b4d-8ad8-8f05ca68058f" width="100%">
 </p>
