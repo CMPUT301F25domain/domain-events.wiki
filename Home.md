@@ -5,8 +5,9 @@
 
 # Members
 
-Farzan Faisal - mfaisal2
-Tesera Berhane - tesera
+* Farzan Faisal - mfaisal2
+* Tesera Berhane - tesera
+* Ahnaf Mahmud - amahmud3
 
 *******
 # Project Milestones
