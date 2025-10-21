@@ -1,5 +1,48 @@
 | **User Story Code** | **User Story Description** | **Risk level** | **Story Points** |
 |---|---|---:|---:|
-| US 01.01.01...... |FILLL THIS OUT  | LOW|  6789|
-|  | |  |  |
-|  |  | |  |
+| US 01.01.01 | FILLL THIS OUT | low | 3 |
+| US 01.01.02 | FILLL THIS OUT | medium | 4 |
+| US 01.01.03 | FILLL THIS OUT | medium | 4 |
+| US 01.01.04 | FILLL THIS OUT | low | 4 |
+| US 01.02.01 | FILLL THIS OUT | low | 3 |
+| US 01.02.02 | FILLL THIS OUT | low | 3 |
+| US 01.02.03 | FILLL THIS OUT | medium | 4 |
+| US 01.02.04 | FILLL THIS OUT | medium | 4 |
+| US 01.04.01 | FILLL THIS OUT | low | 4 |
+| US 01.04.02 | FILLL THIS OUT | low | 4 |
+| US 01.04.03 | FILLL THIS OUT | medium | 4 |
+| US 01.05.01 | FILLL THIS OUT | high | 5 |
+| US 01.05.02 | FILLL THIS OUT | low | 3 |
+| US 01.05.03 | FILLL THIS OUT | low | 3 |
+| US 01.05.04 | FILLL THIS OUT | low | 3 |
+| US 01.05.05 | FILLL THIS OUT | high | 4 |
+| US 01.06.01 | FILLL THIS OUT | medium | 4 |
+| US 01.06.02 | FILLL THIS OUT | medium | 5 |
+| US 01.07.01 | FILLL THIS OUT | high | 5 |
+| US 02.01.01 | FILLL THIS OUT | medium | 4 |
+| US 02.01.04 | FILLL THIS OUT | low | 3 |
+| US 02.02.01 | FILLL THIS OUT | low | 3 |
+| US 02.02.02 | FILLL THIS OUT | high | 5 |
+| US 02.02.03 | FILLL THIS OUT | high | 5 |
+| US 02.03.01 | FILLL THIS OUT | medium | 4 |
+| US 02.04.01 | FILLL THIS OUT | medium | 4 |
+| US 02.04.02 | FILLL THIS OUT | medium | 4 |
+| US 02.05.01 | FILLL THIS OUT | medium | 3 |
+| US 02.05.02 | FILLL THIS OUT | medium | 4 |
+| US 02.05.03 | FILLL THIS OUT | high | 5 |
+| US 02.06.01 | FILLL THIS OUT | low | 3 |
+| US 02.06.02 | FILLL THIS OUT | medium | 4 |
+| US 02.06.03 | FILLL THIS OUT | high | 4 |
+| US 02.06.04 | FILLL THIS OUT | medium | 4 |
+| US 02.06.05 | FILLL THIS OUT | high | 4 |
+| US 02.07.01 | FILLL THIS OUT | low | 4 |
+| US 02.07.02 | FILLL THIS OUT | low | 4 |
+| US 02.07.03 | FILLL THIS OUT | low | 4 |
+| US 03.01.01 | FILLL THIS OUT | high | 5 |
+| US 03.02.01 | FILLL THIS OUT | high | 5 |
+| US 03.03.01 | FILLL THIS OUT | medium | 4 |
+| US 03.04.01 | FILLL THIS OUT | low | 3 |
+| US 03.05.01 | FILLL THIS OUT | low | 3 |
+| US 03.06.01 | FILLL THIS OUT | medium | 4 |
+| US 03.07.01 | FILLL THIS OUT | high | 5 |
+| US 03.08.01 | FILLL THIS OUT | high | 5 |
