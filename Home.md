@@ -8,6 +8,7 @@
 * Farzan Faisal - mfaisal2
 * Tesera Berhane - tesera
 * Ahnaf Mahmud - amahmud3
+* Ian Liu - enhao1
 
 *******
 # Project Milestones
