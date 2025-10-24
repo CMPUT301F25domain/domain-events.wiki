@@ -19,4 +19,4 @@
   
    * [Product Backlog](https://github.com/CMPUT301F25domain/domain-events/wiki/Part-2:-Product-Backlog)
    * [Storyboard - App Layout](https://github.com/CMPUT301F25domain/domain-events/wiki/Part-2:-Storyboard-%E2%80%90-App-Layout)
-   * [CRC Cards](https://github.com/CMPUT301F25domain/domain-events/wiki/CRC-Cards)
+   * [CRC Cards](https://github.com/CMPUT301F25domain/domain-events/wiki/Part-2:-CRC-Cards)
