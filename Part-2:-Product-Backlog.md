@@ -1,5 +1,6 @@
 | **User Story Code** | **User Story Description** | **Risk level** | **Story Points** |
 |---|---|---:|---:|
+# Entrant
 | US 01.01.01 | As an entrant, I want to join the waiting list for a specific event. | low | 3 |
 | US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event. | medium | 4 |
 | US 01.01.03 | As an entrant, I want to be able to see a list of events that I can join the waiting list for. | medium | 4 |
@@ -19,6 +20,8 @@
 | US 01.06.01 | As an entrant, I want to view event details within the app by scanning the promotional QR code. | medium | 4 |
 | US 01.06.02 | As an entrant, I want to be able to sign up for an event from the event details. | medium | 5 |
 | US 01.07.01 | As an entrant, I want to be identified by my device, so that I don’t have to use a username and password. | high | 5 |
+
+# Organizer
 | US 02.01.01 | As an organizer, I want to create a new event and generate a unique promotional QR code that links to the event description and poster in the app. | medium | 4 |
 | US 02.01.04 | As an organizer, I want to set a registration period. | low | 3 |
 | US 02.02.01 | As an organizer, I want to view the list of entrants who joined my event waiting list. | low | 3 |
@@ -38,6 +41,7 @@
 | US 02.07.01 | As an organizer, I want to send notifications to all entrants on the waiting list. | low | 4 |
 | US 02.07.02 | As an organizer, I want to send notifications to all selected entrants. | low | 4 |
 | US 02.07.03 | As an organizer, I want to send notifications to all cancelled entrants. | low | 4 |
+# Admin
 | US 03.01.01 | As an administrator, I want to be able to remove events. | high | 5 |
 | US 03.02.01 | As an administrator, I want to be able to remove profiles. | high | 5 |
 | US 03.03.01 | As an administrator, I want to be able to remove images. | medium | 4 |
