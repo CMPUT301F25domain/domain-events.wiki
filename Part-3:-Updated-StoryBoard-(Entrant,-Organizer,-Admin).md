@@ -1,4 +1,4 @@
-# Part 2: StoryBoard (Entrant, Organizer, Admin)
+# Part 3: Updated StoryBoard (Entrant, Organizer, Admin)
 
 ***
 # Storyboard: Entrant
