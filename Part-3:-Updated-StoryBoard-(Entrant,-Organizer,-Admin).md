@@ -70,5 +70,5 @@
 ***
 ## Storyboard: Bottom Bar Navigation
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/8390c1c1-0343-4b4d-8ad8-8f05ca68058f" width="100%">
+  <img src="https://github.com/user-attachments/assets/8e46f9e1-979d-4c87-a567-648cd91d3229" width="100%">
 </p>
