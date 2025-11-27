@@ -1,4 +1,4 @@
-## Sprint Retrospective
+## Sprint: November 19‐November 26
 **Tesera:**
 - Last week, I worked in my branch on issues **#6**, **#7**, and **#4**.
 - I made progress but am currently blocked from fully completing them.
